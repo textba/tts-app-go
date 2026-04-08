@@ -1,0 +1,16 @@
+.env
+venv/
+node_modules/
+__pycache__/
+*.pyc
+static/audio/
+wwwroot/audio/
+target/
+dist/
+.build/
+zig-out/
+zig-cache/
+*.o
+*.exe
+.DS_Store
+question_history.json
